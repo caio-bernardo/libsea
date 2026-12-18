@@ -1,7 +1,0 @@
-CompileFlags:
-  Add: [-std=c23, -Wall]
----
-If:
-  PathMatch: .*\.h
-CompileFlags:
-  Add: [-xc-header]
