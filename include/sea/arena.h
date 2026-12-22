@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: MIT
 /**
  * @file arena.h
  * @brief Arena style allocators
