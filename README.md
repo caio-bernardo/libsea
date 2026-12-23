@@ -19,9 +19,9 @@ make suggestions.
 
 | Module | Status | Description |
 | --- | --- | --- |
-| [`alloc.h`](include/sea//alloc.h) | ongoing | Memory management interface |
-| [`arena.h`](include/sea/arena.h) | ongoing | Arena style allocator |
-| [`pool.h`](include/sea/pool.h) | ongoing | Pool style allocator |
+| [`alloc.h`](include/sea//alloc.h) | done | Memory management interface |
+| [`arena.h`](include/sea/arena.h) | done | Arena style allocator |
+| [`pool.h`](include/sea/pool.h) | done | Pool style allocator |
 | [`vec.h`](include/sea/vec.h) | planned | Dynamic growable array |
 
 ## How to install
